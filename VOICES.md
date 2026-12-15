@@ -3,7 +3,7 @@
 Run **Actions > Refresh TTS Voices > Run workflow** to update both engines together.
 The weekly refresh runs on the default branch. Select kokoro for a manual branch refresh; both engines refresh weekly after merge.
 
-**Available voices:** 369 (315 Edge, 54 Kokoro)
+**Available voices:** 364 (310 Edge, 54 Kokoro)
 
 Set tts_engine in config.json to edge or kokoro. Role defaults are in `roles.<role>.voices.<engine>`.
 A templates.json voice override must belong to the selected engine.
@@ -80,11 +80,8 @@ Kokoro model weights: Apache-2.0. See https://huggingface.co/hexgrad/Kokoro-82M.
 | edge | en-AU-WilliamMultilingualNeural | Male | en-AU | Microsoft WilliamMultilingual Online (Natural) - English (Australia) | Yes |
 | edge | en-CA-ClaraNeural | Female | en-CA | Microsoft Clara Online (Natural) - English (Canada) | Yes |
 | edge | en-CA-LiamNeural | Male | en-CA | Microsoft Liam Online (Natural) - English (Canada) | Yes |
-| edge | en-GB-LibbyNeural | Female | en-GB | Microsoft Libby Online (Natural) - English (United Kingdom) | Yes |
-| edge | en-GB-MaisieNeural | Female | en-GB | Microsoft Maisie Online (Natural) - English (United Kingdom) | Yes |
-| edge | en-GB-RyanNeural | Male | en-GB | Microsoft Ryan Online (Natural) - English (United Kingdom) | Yes |
-| edge | en-GB-SoniaNeural | Female | en-GB | Microsoft Sonia Online (Natural) - English (United Kingdom) | Yes |
-| edge | en-GB-ThomasNeural | Male | en-GB | Microsoft Thomas Online (Natural) - English (United Kingdom) | Yes |
+| edge | en-GB-HollieNeural | Female | en-GB | Microsoft Hollie Online (Natural) - English (United Kingdom) | Yes |
+| edge | en-GB-OliverNeural | Male | en-GB | Microsoft Oliver Online (Natural) - English (United Kingdom) | Yes |
 | edge | en-HK-SamNeural | Male | en-HK | Microsoft Sam Online (Natural) - English (Hongkong) | Yes |
 | edge | en-HK-YanNeural | Female | en-HK | Microsoft Yan Online (Natural) - English (Hong Kong SAR) | Yes |
 | edge | en-IE-ConnorNeural | Male | en-IE | Microsoft Connor Online (Natural) - English (Ireland) | Yes |
@@ -205,8 +202,6 @@ Kokoro model weights: Apache-2.0. See https://huggingface.co/hexgrad/Kokoro-82M.
 | edge | is-IS-GudrunNeural | Female | is-IS | Microsoft Gudrun Online (Natural) - Icelandic (Iceland) | Yes |
 | edge | is-IS-GunnarNeural | Male | is-IS | Microsoft Gunnar Online (Natural) - Icelandic (Iceland) | Yes |
 | edge | it-IT-DiegoNeural | Male | it-IT | Microsoft Diego Online (Natural) - Italian (Italy) | Yes |
-| edge | it-IT-ElsaNeural | Female | it-IT | Microsoft Elsa Online (Natural) - Italian (Italy) | Yes |
-| edge | it-IT-GiuseppeMultilingualNeural | Male | it-IT | Microsoft GiuseppeMultilingual Online (Natural) - Italian (Italy) | Yes |
 | edge | it-IT-IsabellaNeural | Female | it-IT | Microsoft Isabella Online (Natural) - Italian (Italy) | Yes |
 | edge | iu-Cans-CA-SiqiniqNeural | Female | iu-Cans-CA | Microsoft Siqiniq Online (Natural) - Inuktitut (Syllabics, Canada) | Yes |
 | edge | iu-Cans-CA-TaqqiqNeural | Male | iu-Cans-CA | Microsoft Taqqiq Online (Natural) - Inuktitut (Syllabics, Canada) | Yes |
