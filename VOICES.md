@@ -3,7 +3,7 @@
 Run **Actions > Refresh TTS Voices > Run workflow** to update both engines together.
 The weekly refresh runs on the default branch. Select kokoro for a manual branch refresh; both engines refresh weekly after merge.
 
-**Available voices:** 364 (310 Edge, 54 Kokoro)
+**Available voices:** 363 (309 Edge, 54 Kokoro)
 
 Set tts_engine in config.json to edge or kokoro. Role defaults are in `roles.<role>.voices.<engine>`.
 A templates.json voice override must belong to the selected engine.
@@ -257,7 +257,6 @@ Kokoro model weights: Apache-2.0. See https://huggingface.co/hexgrad/Kokoro-82M.
 | edge | ps-AF-LatifaNeural | Female | ps-AF | Microsoft Latifa Online (Natural) - Pashto (Afghanistan) | Yes |
 | edge | pt-BR-AntonioNeural | Male | pt-BR | Microsoft Antonio Online (Natural) - Portuguese (Brazil) | Yes |
 | edge | pt-BR-FranciscaNeural | Female | pt-BR | Microsoft Francisca Online (Natural) - Portuguese (Brazil) | Yes |
-| edge | pt-BR-ThalitaMultilingualNeural | Female | pt-BR | Microsoft ThalitaMultilingual Online (Natural) - Portuguese (Brazil) | Yes |
 | edge | pt-PT-DuarteNeural | Male | pt-PT | Microsoft Duarte Online (Natural) - Portuguese (Portugal) | Yes |
 | edge | pt-PT-RaquelNeural | Female | pt-PT | Microsoft Raquel Online (Natural) - Portuguese (Portugal) | Yes |
 | edge | ro-RO-AlinaNeural | Female | ro-RO | Microsoft Alina Online (Natural) - Romanian (Romania) | Yes |
